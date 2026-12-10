@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Job Requisition Details" section_id="dbbf1051094b41bd8a80cb21818cac8f" sys_domain="global" table="x_2133455_walk_i_0_job_req" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:32</sys_created_on>
+            <sys_id>bb0d32f677ca43488d844d1d1127fe4c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Job Requisition Details" display_value="Job Requisition Details" name="x_2133455_walk_i_0_job_req" sys_domain="global" view="Default view">dbbf1051094b41bd8a80cb21818cac8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:32</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:32</sys_created_on>
+            <sys_id>7b186655229348229987a14e9a79a305</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Job Requisition Details" display_value="Job Requisition Details" name="x_2133455_walk_i_0_job_req" sys_domain="global" view="Default view">dbbf1051094b41bd8a80cb21818cac8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:32</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>job_title</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:32</sys_created_on>
+            <sys_id>1d9c3a6339664071868d1888457bf919</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Job Requisition Details" display_value="Job Requisition Details" name="x_2133455_walk_i_0_job_req" sys_domain="global" view="Default view">dbbf1051094b41bd8a80cb21818cac8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:32</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>department</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:32</sys_created_on>
+            <sys_id>fbaaaf70832948ff85bb74b51efd2993</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Job Requisition Details" display_value="Job Requisition Details" name="x_2133455_walk_i_0_job_req" sys_domain="global" view="Default view">dbbf1051094b41bd8a80cb21818cac8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:32</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>open_positions</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:32</sys_created_on>
+            <sys_id>9873b5114ee14ddcbd92846d036b1b3f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Job Requisition Details" display_value="Job Requisition Details" name="x_2133455_walk_i_0_job_req" sys_domain="global" view="Default view">dbbf1051094b41bd8a80cb21818cac8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:32</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>priority</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:32</sys_created_on>
+            <sys_id>92ad51d8647b41e49e20b447f134bf72</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Job Requisition Details" display_value="Job Requisition Details" name="x_2133455_walk_i_0_job_req" sys_domain="global" view="Default view">dbbf1051094b41bd8a80cb21818cac8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:32</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:32</sys_created_on>
+            <sys_id>83aa0f25d55440ca80ba9741ebd360b1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Job Requisition Details" display_value="Job Requisition Details" name="x_2133455_walk_i_0_job_req" sys_domain="global" view="Default view">dbbf1051094b41bd8a80cb21818cac8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:32</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>status</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:32</sys_created_on>
+            <sys_id>adef26efaf704f5b947a2d33dee5d8f8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Job Requisition Details" display_value="Job Requisition Details" name="x_2133455_walk_i_0_job_req" sys_domain="global" view="Default view">dbbf1051094b41bd8a80cb21818cac8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:32</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>hiring_manager</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:32</sys_created_on>
+            <sys_id>2905f03ba3164d099ee6cfe76e830356</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Job Requisition Details" display_value="Job Requisition Details" name="x_2133455_walk_i_0_job_req" sys_domain="global" view="Default view">dbbf1051094b41bd8a80cb21818cac8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:32</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>location</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:32</sys_created_on>
+            <sys_id>22591f00eb234ec3b0527506c55b4f29</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Job Requisition Details" display_value="Job Requisition Details" name="x_2133455_walk_i_0_job_req" sys_domain="global" view="Default view">dbbf1051094b41bd8a80cb21818cac8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:32</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>experience_range</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:32</sys_created_on>
+            <sys_id>2e7f1add15b04617ad0b0c55ba373bc6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Job Requisition Details" display_value="Job Requisition Details" name="x_2133455_walk_i_0_job_req" sys_domain="global" view="Default view">dbbf1051094b41bd8a80cb21818cac8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:32</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:32</sys_created_on>
+            <sys_id>d66334bff7194a129a51d6ec93810be5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Job Requisition Details" display_value="Job Requisition Details" name="x_2133455_walk_i_0_job_req" sys_domain="global" view="Default view">dbbf1051094b41bd8a80cb21818cac8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:32</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>required_skills</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:32</sys_created_on>
+            <sys_id>e2d1635b5a514938943552dc5750b027</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Job Requisition Details" display_value="Job Requisition Details" name="x_2133455_walk_i_0_job_req" sys_domain="global" view="Default view">dbbf1051094b41bd8a80cb21818cac8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:32</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Job Requisition Details</caption>
+            <header>false</header>
+            <name>x_2133455_walk_i_0_job_req</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 05:54:24</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>dbbf1051094b41bd8a80cb21818cac8f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2133455_walk_i_0_job_req</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Walk-In Recruitment Management" source="x_2133455_walk_i_0">2968e3312f411310ecfd098a6fa4e3af</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+            <sys_update_name>sys_ui_section_dbbf1051094b41bd8a80cb21818cac8f</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 05:54:24</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

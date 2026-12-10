@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas">
     <par_dashboard_canvas action="INSERT_OR_UPDATE">
-        <dashboard display_value="">f4dd1e9ff2184c6dacb2ac23d9524d04</dashboard>
-        <dashboard_tab display_value="">d82ac8b0076c406f8395ebfb8e34d663</dashboard_tab>
+        <dashboard display_value="Recruitment Dashboard">f4dd1e9ff2184c6dacb2ac23d9524d04</dashboard>
+        <dashboard_tab display_value="Interview Pipeline">d82ac8b0076c406f8395ebfb8e34d663</dashboard_tab>
         <layout/>
         <sys_class_name>par_dashboard_canvas</sys_class_name>
         <sys_created_by>admin</sys_created_by>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="08eb67df92394ef48392aced7e4dfaf2" label="Offer" name="x_2133455_walk_i_0_offer" type="collection">
+        <element label="Joining Date" name="joining_date" type="glide_date"/>
+        <element default="draft" label="Offer Status" name="offer_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Rejected" sequence="5" value="rejected"/>
+                <element inactive_on_update="false" label="Sent" sequence="3" value="sent"/>
+                <element inactive_on_update="false" label="Joined" sequence="6" value="joined"/>
+                <element inactive_on_update="false" label="Draft" sequence="1" value="draft"/>
+                <element inactive_on_update="false" label="Approved" sequence="2" value="approved"/>
+                <element inactive_on_update="false" label="Accepted" sequence="4" value="accepted"/>
+            </choice>
+        </element>
+        <element label="Acceptance Date" name="acceptance_date" type="glide_date"/>
+        <element label="Proposed Salary" name="proposed_salary" type="decimal"/>
+        <element display="true" label="Candidate" mandatory="true" name="candidate" reference="x_2133455_walk_i_0_candidate" type="reference"/>
+        <index name="index">
+            <element name="candidate"/>
+        </index>
+    </element>
+</database>

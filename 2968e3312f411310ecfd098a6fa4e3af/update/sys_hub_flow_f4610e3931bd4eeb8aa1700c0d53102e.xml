@@ -1057,6 +1057,7 @@
         <sys_id>f4610e3931bd4eeb8aa1700c0d53102e</sys_id>
         <latest_snapshot>ae30b7712f811310ecfd098a6fa4e32a</latest_snapshot>
         <compiler_build/>
+        <version_record/>
     </sys_hub_flow>
     <sys_flow_trigger_plan action="delete_multiple" query="plan_id=f4610e3931bd4eeb8aa1700c0d53102e^sys_idNOT IN7230b7712f811310ecfd098a6fa4e394"/>
     <sys_flow_trigger_plan action="INSERT_OR_UPDATE">

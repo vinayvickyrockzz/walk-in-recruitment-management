@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1e52896b82f94bd39aa495951620d7c4" label="Interview Round" name="x_2133455_walk_i_0_int_round" type="collection">
+        <element label="Duration" name="duration" type="glide_duration"/>
+        <element label="Scheduled End" name="scheduled_end" type="glide_date_time"/>
+        <element label="Panel Member" name="panel_member" reference="sys_user" type="reference"/>
+        <element label="Scheduled Start" name="scheduled_start" type="glide_date_time"/>
+        <element display="true" label="Candidate" mandatory="true" name="candidate" reference="x_2133455_walk_i_0_candidate" type="reference"/>
+        <element default="scheduled" label="Round Status" name="round_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Completed" sequence="3" value="completed"/>
+                <element inactive_on_update="false" label="Cleared" sequence="6" value="cleared"/>
+                <element inactive_on_update="false" label="In Progress" sequence="2" value="in_progress"/>
+                <element inactive_on_update="false" label="Hold" sequence="4" value="hold"/>
+                <element inactive_on_update="false" label="Rejected" sequence="5" value="rejected"/>
+                <element inactive_on_update="false" label="Scheduled" sequence="1" value="scheduled"/>
+            </choice>
+        </element>
+        <element label="Has Feedback" name="has_feedback" type="boolean"/>
+        <element label="Actual End" name="actual_end" type="glide_date_time"/>
+        <element label="Round Type" mandatory="true" name="round_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="HR Screening" sequence="1" value="hr_screening"/>
+                <element inactive_on_update="false" label="Technical Round 2" sequence="3" value="technical_round_2"/>
+                <element inactive_on_update="false" label="Final Discussion" sequence="6" value="final_discussion"/>
+                <element inactive_on_update="false" label="Technical Round 3" sequence="4" value="technical_round_3"/>
+                <element inactive_on_update="false" label="Managerial Round" sequence="5" value="managerial_round"/>
+                <element inactive_on_update="false" label="Technical Round 1" sequence="2" value="technical_round_1"/>
+            </choice>
+        </element>
+        <element label="Actual Start" name="actual_start" type="glide_date_time"/>
+        <element default="1" label="Round Number" mandatory="true" name="round_number" type="integer"/>
+        <index name="index">
+            <element name="candidate"/>
+        </index>
+        <index name="index2">
+            <element name="panel_member"/>
+        </index>
+    </element>
+</database>

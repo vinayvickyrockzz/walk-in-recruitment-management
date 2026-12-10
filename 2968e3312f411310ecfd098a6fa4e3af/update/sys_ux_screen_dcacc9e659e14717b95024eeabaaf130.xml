@@ -14,7 +14,7 @@
         <required_translations/>
         <rollback_screen/>
         <screen_condition/>
-        <screen_type display_value="">d408e12c130c437bb5d70fda53fffe62</screen_type>
+        <screen_type display_value="Record Default">d408e12c130c437bb5d70fda53fffe62</screen_type>
         <sys_class_name>sys_ux_screen</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-10 09:07:36</sys_created_on>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="cd843bd66f6d43e8a48e2ef5604c9c89" label="Job Requisition" name="x_2133455_walk_i_0_job_req" type="collection">
+        <element default="medium" label="Priority" name="priority" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="High" sequence="1" value="high"/>
+                <element inactive_on_update="false" label="Medium" sequence="2" value="medium"/>
+                <element inactive_on_update="false" label="Low" sequence="3" value="low"/>
+            </choice>
+        </element>
+        <element default="open" label="Status" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Closed" sequence="2" value="closed"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="4" value="cancelled"/>
+                <element inactive_on_update="false" label="On Hold" sequence="3" value="on_hold"/>
+                <element inactive_on_update="false" label="Open" sequence="1" value="open"/>
+            </choice>
+        </element>
+        <element label="Department" name="department" reference="cmn_department" type="reference"/>
+        <element label="Experience Range" max_length="50" name="experience_range" type="string"/>
+        <element label="Hiring Manager" name="hiring_manager" reference="sys_user" type="reference"/>
+        <element display="true" label="Job Title" mandatory="true" max_length="200" name="job_title" type="string"/>
+        <element label="Required Skills" max_length="1000" name="required_skills" type="string"/>
+        <element label="Location" max_length="200" name="location" type="string"/>
+        <element default="javascript:global.getNextObjNumberPadded();" label="Requisition Number" name="number" type="string"/>
+        <element default="1" label="Open Positions" name="open_positions" type="integer"/>
+        <index name="index">
+            <element name="department"/>
+        </index>
+        <index name="index2">
+            <element name="hiring_manager"/>
+        </index>
+    </element>
+</database>

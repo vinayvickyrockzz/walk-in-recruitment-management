@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_schedule_run">
+    <sys_atf_schedule_run action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <browser_name>any</browser_name>
+        <browser_version/>
+        <description>Run suite 'Walk-In Recruitment Core Tests' on a system with this configuration:
+Any browser on any version
+Any operating system on any version</description>
+        <order>100</order>
+        <os_name>any</os_name>
+        <os_version/>
+        <schedule display_value="CICD adhoc schedule">ae89d84a2fc51310ecfd098a6fa4e3fa</schedule>
+        <sys_class_name>sys_atf_schedule_run</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 09:25:40</sys_created_on>
+        <sys_id>3a891c4a2fc51310ecfd098a6fa4e307</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>100</sys_name>
+        <sys_package display_value="Walk-In Recruitment Management" source="x_2133455_walk_i_0">2968e3312f411310ecfd098a6fa4e3af</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_update_name>sys_atf_schedule_run_3a891c4a2fc51310ecfd098a6fa4e307</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 09:25:40</sys_updated_on>
+        <test_suite display_value="Walk-In Recruitment Core Tests">4e469cce2f851310ecfd098a6fa4e306</test_suite>
+        <watch_list/>
+    </sys_atf_schedule_run>
+</record_update>

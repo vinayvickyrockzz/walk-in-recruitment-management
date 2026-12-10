@@ -4,7 +4,7 @@
         <description/>
         <name>view</name>
         <order>1000</order>
-        <page display_value="">8053643f36b6425b95dab0a8dda343e4</page>
+        <page display_value="Recruitment Management">8053643f36b6425b95dab0a8dda343e4</page>
         <required_translations/>
         <route/>
         <suffix>view</suffix>

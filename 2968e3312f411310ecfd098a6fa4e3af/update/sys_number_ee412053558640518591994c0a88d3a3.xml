@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_2133455_walk_i_0_candidate">x_2133455_walk_i_0_candidate</category>
+        <maximum_digits>6</maximum_digits>
+        <number>1</number>
+        <prefix>CAN</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 05:54:23</sys_created_on>
+        <sys_id>ee412053558640518591994c0a88d3a3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>CAN</sys_name>
+        <sys_package display_value="Walk-In Recruitment Management" source="x_2133455_walk_i_0">2968e3312f411310ecfd098a6fa4e3af</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_update_name>sys_number_ee412053558640518591994c0a88d3a3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 05:54:23</sys_updated_on>
+    </sys_number>
+</record_update>

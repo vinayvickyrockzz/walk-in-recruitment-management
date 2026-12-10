@@ -3,16 +3,16 @@
         <sys_ui_form_section action="INSERT_OR_UPDATE">
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-10 08:29:44</sys_created_on>
+            <sys_created_on>2026-12-10 09:07:32</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
             <sys_id>f676c6bc40324c04b9d4841bb485597c</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_overrides/>
             <sys_ui_form display_value="x_2133455_walk_i_0_hold_q" name="x_2133455_walk_i_0_hold_q" sys_domain="global" view="Default view">d2eb76845d4f47fd88dcd15e724305a1</sys_ui_form>
-            <sys_ui_section display_value="">0bdce2c097cf4f3bbf751c4151884ec2</sys_ui_section>
+            <sys_ui_section caption="Hold Queue Details" display_value="Hold Queue Details" name="x_2133455_walk_i_0_hold_q" sys_domain="global" view="Default view">0bdce2c097cf4f3bbf751c4151884ec2</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-10 08:29:44</sys_updated_on>
+            <sys_updated_on>2026-12-10 09:07:32</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form action="INSERT_OR_UPDATE">
             <name>x_2133455_walk_i_0_hold_q</name>

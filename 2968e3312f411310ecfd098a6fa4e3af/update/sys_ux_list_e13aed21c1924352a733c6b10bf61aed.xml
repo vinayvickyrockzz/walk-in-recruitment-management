@@ -6,7 +6,7 @@
         <condition table="x_2133455_walk_i_0_job_req">status=open^EQ<item endquery="false" field="status" goto="false" newquery="false" operator="=" or="false" value="open"/>
             <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
         </condition>
-        <configuration display_value="">8a05cbc774b643e1a04e7994450236b6</configuration>
+        <configuration display_value="Recruitment Workspace List Config">8a05cbc774b643e1a04e7994450236b6</configuration>
         <enable_column_calculations>true</enable_column_calculations>
         <enable_infinite_scroll>false</enable_infinite_scroll>
         <enable_related_hierarchy>false</enable_related_hierarchy>

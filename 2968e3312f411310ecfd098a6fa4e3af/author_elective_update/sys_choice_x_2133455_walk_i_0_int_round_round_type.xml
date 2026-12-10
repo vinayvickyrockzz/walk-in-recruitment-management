@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="round_type" table="x_2133455_walk_i_0_int_round" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>round_type</element>
+            <name>x_2133455_walk_i_0_int_round</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 05:54:23</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>round_type</sys_name>
+            <sys_package display_value="Walk-In Recruitment Management" source="x_2133455_walk_i_0">2968e3312f411310ecfd098a6fa4e3af</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+            <sys_update_name>sys_choice_x_2133455_walk_i_0_int_round_round_type</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 05:54:23</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>round_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>HR Screening</label>
+            <language>en</language>
+            <name>x_2133455_walk_i_0_int_round</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:29</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:29</sys_updated_on>
+            <value>hr_screening</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>round_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Technical Round 1</label>
+            <language>en</language>
+            <name>x_2133455_walk_i_0_int_round</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:29</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:29</sys_updated_on>
+            <value>technical_round_1</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>round_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Technical Round 2</label>
+            <language>en</language>
+            <name>x_2133455_walk_i_0_int_round</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:29</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:29</sys_updated_on>
+            <value>technical_round_2</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>round_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Technical Round 3</label>
+            <language>en</language>
+            <name>x_2133455_walk_i_0_int_round</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:29</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:29</sys_updated_on>
+            <value>technical_round_3</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>round_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Managerial Round</label>
+            <language>en</language>
+            <name>x_2133455_walk_i_0_int_round</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:29</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:29</sys_updated_on>
+            <value>managerial_round</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>round_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Final Discussion</label>
+            <language>en</language>
+            <name>x_2133455_walk_i_0_int_round</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:29</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:29</sys_updated_on>
+            <value>final_discussion</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

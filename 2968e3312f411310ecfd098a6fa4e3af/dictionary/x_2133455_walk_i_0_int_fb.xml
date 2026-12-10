@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="cdbb87e0c92b4a46a53019e369666e23" label="Interview Feedback" name="x_2133455_walk_i_0_int_fb" type="collection">
+        <element label="Interviewer" mandatory="true" name="interviewer" reference="sys_user" type="reference"/>
+        <element display="true" label="Candidate" mandatory="true" name="candidate" reference="x_2133455_walk_i_0_candidate" type="reference"/>
+        <element label="Interview Round" mandatory="true" name="interview_round" reference="x_2133455_walk_i_0_int_round" type="reference"/>
+        <element label="Overall Rating" name="overall_rating" type="integer"/>
+        <element label="Recommendation" name="recommendation" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Select" sequence="1" value="select"/>
+                <element inactive_on_update="false" label="Next Round" sequence="4" value="next_round"/>
+                <element inactive_on_update="false" label="Reject" sequence="2" value="reject"/>
+                <element inactive_on_update="false" label="Hold" sequence="3" value="hold"/>
+            </choice>
+        </element>
+        <element label="Problem Solving Rating" name="problem_solving_rating" type="integer"/>
+        <element label="Comments" max_length="4000" name="comments" type="string"/>
+        <element label="Technical Rating" name="technical_rating" type="integer"/>
+        <element label="Communication Rating" name="communication_rating" type="integer"/>
+        <index name="index">
+            <element name="candidate"/>
+        </index>
+        <index name="index2">
+            <element name="interview_round"/>
+        </index>
+        <index name="index3">
+            <element name="interviewer"/>
+        </index>
+    </element>
+</database>
