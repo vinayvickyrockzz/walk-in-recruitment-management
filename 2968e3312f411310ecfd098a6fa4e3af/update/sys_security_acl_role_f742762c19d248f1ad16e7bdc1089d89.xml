@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:01:44</sys_created_on>
+        <sys_id>f742762c19d248f1ad16e7bdc1089d89</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2133455_walk_i_0_offer.x_2133455_walk_i_0.hiring_manager</sys_name>
+        <sys_package display_value="Walk-In Recruitment Management" source="x_2133455_walk_i_0">2968e3312f411310ecfd098a6fa4e3af</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_security_acl display_value="x_2133455_walk_i_0_offer">aa00fe0d9caa43f7ab16ff7eeacb8cb5</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_f742762c19d248f1ad16e7bdc1089d89</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:01:44</sys_updated_on>
+        <sys_user_role display_value="x_2133455_walk_i_0.hiring_manager" name="x_2133455_walk_i_0.hiring_manager">f74e3d5b0e8842b090769d9b22fdafc9</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
