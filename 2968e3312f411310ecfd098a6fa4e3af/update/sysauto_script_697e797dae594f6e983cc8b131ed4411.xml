@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysauto_script">
+    <sysauto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time>1970-01-01 08:00:00</entered_time>
+        <max_drift/>
+        <name>Waitlist Follow-up Reminder</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as/>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek>1</run_dayofweek>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month/>
+        <run_period/>
+        <run_start/>
+        <run_time>1970-01-01 08:00:00</run_time>
+        <run_type>daily</run_type>
+        <run_weekinmonth/>
+        <script><![CDATA[(function () {
+    try {
+        var now = new GlideDateTime();
+        var sevenDaysOut = new GlideDateTime();
+        sevenDaysOut.addSeconds(7 * 24 * 60 * 60);
+
+        var gr = new GlideRecord('x_2133455_walk_i_0_candidate');
+        gr.addQuery('candidate_status', 'waitlisted');
+        gr.addQuery('followup_date', '>=', now.getDate().getValue());
+        gr.addQuery('followup_date', '<=', sevenDaysOut.getDate().getValue());
+        gr.addNotNullQuery('assigned_recruiter');
+        gr.query();
+
+        var count = 0;
+        while (gr.next()) {
+            var recruiterGr = gr.assigned_recruiter.getRefRecord();
+            var recruiterEmail = recruiterGr.getValue('email') || '';
+            var recruiterName = recruiterGr.getDisplayValue();
+            var candidateName = gr.getValue('first_name') + ' ' + gr.getValue('last_name');
+            var followupDate = gr.followup_date.getDisplayValue();
+            var waitlistReason = gr.getValue('waitlist_reason') || 'N/A';
+
+            if (recruiterEmail) {
+                var subject = 'Waitlist Follow-up Reminder';
+                var body = 'This is a reminder to follow up with a waitlisted candidate.\n\n' +
+                    'Candidate: ' + candidateName + '\n' +
+                    'Follow-up Date: ' + followupDate + '\n' +
+                    'Waitlist Reason: ' + waitlistReason + '\n' +
+                    'Assigned Recruiter: ' + recruiterName + '\n\n' +
+                    'Please review this candidate and take appropriate action before the follow-up date.';
+
+                var email = new GlideEmailOutbound();
+                email.setSubject(subject);
+                email.setBody(body);
+                email.addRecipient(recruiterEmail);
+                email.save();
+
+                count++;
+            }
+        }
+
+        gs.info('Waitlist Follow-up Reminder: Sent ' + count + ' reminders');
+    } catch (e) {
+        gs.error('Waitlist Follow-up Reminder failed: ' + e.message);
+    }
+})();
+]]></script>
+        <sys_class_name>sysauto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 09:04:36</sys_created_on>
+        <sys_id>697e797dae594f6e983cc8b131ed4411</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Waitlist Follow-up Reminder</sys_name>
+        <sys_package display_value="Walk-In Recruitment Management" source="x_2133455_walk_i_0">2968e3312f411310ecfd098a6fa4e3af</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_update_name>sysauto_script_697e797dae594f6e983cc8b131ed4411</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 09:04:36</sys_updated_on>
+        <time_zone/>
+        <upgrade_safe>false</upgrade_safe>
+    </sysauto_script>
+</record_update>
