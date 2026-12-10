@@ -23,9 +23,7 @@
         <set_start_to/>
         <start_condition table="x_2133455_walk_i_0_int_round">round_status=completed<item endquery="false" field="round_status" goto="false" newquery="false" operator="=" or="false" value="completed"/>
         </start_condition>
-        <stop_condition table="x_2133455_walk_i_0_int_round">round_status=cleared^ORround_status=rejected^ORround_status=hold<item endquery="false" field="round_status" goto="false" newquery="false" operator="=" or="false" value="cleared"/>
-            <item endquery="false" field="round_status" goto="false" newquery="false" operator="=" or="true" value="rejected"/>
-            <item endquery="false" field="round_status" goto="false" newquery="false" operator="=" or="true" value="hold"/>
+        <stop_condition table="x_2133455_walk_i_0_int_round">has_feedback=true<item endquery="false" field="has_feedback" goto="false" newquery="false" operator="=" or="false" value="true"/>
         </stop_condition>
         <sys_class_name>contract_sla</sys_class_name>
         <sys_created_by>admin</sys_created_by>
