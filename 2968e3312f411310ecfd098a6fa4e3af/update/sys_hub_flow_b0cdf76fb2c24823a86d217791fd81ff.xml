@@ -1,0 +1,779 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>timeFromCreateToActivate=10000</attributes>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source>fluent</generation_source>
+        <internal_name>candidate_registration</internal_name>
+        <label_cache>[{"name":"Created_1.current.number","label":"Trigger - Record Created➛x_2133455_walk_i_0_candidate Record➛Number","type":"string","base_type":"string","usedInstances":{"07ba05d5-bf6c-4d4d-bfe3-b78f8acb8f2a":["ah_subject"],"274d7f02-75c9-4184-8961-2834441b418a":["log_message"]},"attributes":{}},{"name":"Created_1.current","label":"Trigger - Record Created➛x_2133455_walk_i_0_candidate Record","type":"reference","base_type":"reference","usedInstances":{"07ba05d5-bf6c-4d4d-bfe3-b78f8acb8f2a":["record"]},"attributes":{}},{"name":"Created_1.current.email","label":"Trigger - Record Created➛x_2133455_walk_i_0_candidate Record➛Email","type":"string","base_type":"string","usedInstances":{"07ba05d5-bf6c-4d4d-bfe3-b78f8acb8f2a":["ah_to"]},"attributes":{}}]</label_cache>
+        <master_snapshot>3c3073712f811310ecfd098a6fa4e3f4</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Candidate Registration</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>7830b3712f811310ecfd098a6fa4e37b</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:24:52</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b0cdf76fb2c24823a86d217791fd81ff</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Candidate Registration</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Walk-In Recruitment Management" source="x_2133455_walk_i_0">2968e3312f411310ecfd098a6fa4e3af</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_update_name>sys_hub_flow_b0cdf76fb2c24823a86d217791fd81ff</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:03</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=b0cdf76fb2c24823a86d217791fd81ff"/>
+    <sys_variable_value action="delete_multiple" query="document_key=b0cdf76fb2c24823a86d217791fd81ff"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition/>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:25:03</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7830b3712f811310ecfd098a6fa4e37b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:03</sys_updated_on>
+        <table>x_2133455_walk_i_0_candidate</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>b0cdf76fb2c24823a86d217791fd81ff</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:25:03</sys_created_on>
+        <sys_id>7430b3712f811310ecfd098a6fa4e37c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:03</sys_updated_on>
+        <trigger display_value="">7830b3712f811310ecfd098a6fa4e37b</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=b0cdf76fb2c24823a86d217791fd81ff^sys_idNOT IN7430b3712f811310ecfd098a6fa4e37c"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=b0cdf76fb2c24823a86d217791fd81ff"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=b0cdf76fb2c24823a86d217791fd81ff"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=b0cdf76fb2c24823a86d217791fd81ff^sys_idNOT IN2c3073712f811310ecfd098a6fa4e301,e83073712f811310ecfd098a6fa4e32d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,timeFromCreateToActivate=7000,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Candidate Registration">b0cdf76fb2c24823a86d217791fd81ff</model>
+        <model_id>b0cdf76fb2c24823a86d217791fd81ff</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_b0cdf76fb2c24823a86d217791fd81ff</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:25:01</sys_created_on>
+        <sys_id>2c3073712f811310ecfd098a6fa4e301</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:01</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=2c3073712f811310ecfd098a6fa4e301"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Candidate Registration">b0cdf76fb2c24823a86d217791fd81ff</model>
+        <model_id>b0cdf76fb2c24823a86d217791fd81ff</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_b0cdf76fb2c24823a86d217791fd81ff</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:25:02</sys_created_on>
+        <sys_id>e83073712f811310ecfd098a6fa4e32d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:02</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e83073712f811310ecfd098a6fa4e32d"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=b0cdf76fb2c24823a86d217791fd81ff"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b0cdf76fb2c24823a86d217791fd81ff"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=b0cdf76fb2c24823a86d217791fd81ff^sys_idNOT IN0810d88983c949669150e39bbd32bd1b"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Candidate Registration">b0cdf76fb2c24823a86d217791fd81ff</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:24:52</sys_created_on>
+        <sys_id>0810d88983c949669150e39bbd32bd1b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:02</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/+1X30/bMBD+V6w8bVInwRgvvG1jSJXYkIBtDwhFbnxpLVy7sy9tM8T/vnN+tCZNIYxmmyaeWp+du+/uvs+5XN1GaOV4DHaoHXKdwEXuhiI6iqJBpPgIFP295CMFtJYawWquLvMZkBm9OdZ86vcEzEAL0Fg+mkyMTOBUOlpfXQ+iKdeCo7F5dIQ2g0GUWjO9hOlMcSRfKVeOjMYKsNHR/t7eICr8VkHI4ZyrzK+X8dv9g4N3h4fxgqubWMZ7cUK+pfB+CIZ05DL/1u10MpFKWNAlxhm3FBM9gtuN3BtwsKUEFXrCDkv0xRCrxIL0K4sFLs60yoMjSyd/QvF85iAOClqdSC8mZnEOKRDiBE6kLsJVm8okXK1WHKmrowzBUS53d6u6nEhQVXNdYuUM3yco53UD7gZd2HCeaXam2acqR1ZUyG3So6TAI9S4pazgR+YTKjJP6855ltDh9DSIajRLMkvZI6N6srrKDGsE6XDKx1CGIb8KEgyakH514eqzdE7qcZD7FijF/iYWlYeAamI8B8J1G1G6CsVmOjY6XlFvLZkaf0MbtbmDCLa2fGtsbHDgX9VGxMXc81zUlOtBLN8noNkFUKuN/0X0Ld+xXEYGJ02KpsayD2RnQx+JF+AL4Xwx+k1oq7D1pyBN5JDrgCFQ32dWo90CrDdcXTCRa8t2D+rZWl8Qq2K3YtP8PhEaWq+sHaW+hbDbg7+oPVCdMgviy64FznW+oW8fSWqSdM4SQ8GW2JtSRjy5GVuTabENxfoEeyUg5ZnC1/29ko2Fh+HcP/E3heoR0e0XajQsZlOp4V5Hva4p1xr2RZ1lqT4amvyxvLqb2qy33JM+ZZ7IhiQAUHNhkwHd+h4m0+IeW/Lqre/VF93vtn3BNboYTcyFiAPEq4+AqRGgjoOuVL0mes8ydNFd0DOaQ1efaT2NcsVE0NMc13bN0xDir3gquu3tQjUaYpO2DkEyZVVxaPIf5QwnQJgUXS/kuUDV5+DoG9qEdmwYbTD7R8DtZlDzSFqmtbLdjQugND5lVmsw8pHgL++DtvIVytxQ81hJAbEq93b/Yih4EEBr7VwV/blvjNZ0HwqILSX4D7ly/Qv2r5SBBBUAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=b0cdf76fb2c24823a86d217791fd81ff^sys_idNOT IN07ba05d5bf6c4d4dbfe3b78f8acb8f2a,274d7f0275c9418489612834441b418a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="">c1806bf4a70323008299b39f087901cb</action_type_parent>
+        <attributes>timeFromCreateToActivate=7000</attributes>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Candidate Registration">b0cdf76fb2c24823a86d217791fd81ff</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:24:52</sys_created_on>
+        <sys_id>07ba05d5bf6c4d4dbfe3b78f8acb8f2a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:02</sys_updated_on>
+        <ui_id>07ba05d5-bf6c-4d4d-bfe3-b78f8acb8f2a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227bOBD9FULPrla2fInz1rURbIBegCToYlEUAkVSFjeUqCWpOF4j/75DibblCxQ7bRYumjdzeDszPGdm5K9LL8cZ8y49g2PBomrQ8R6wKK3xMep1w7A/GERzLO4jHgURwTnlFBu7jHJdCLz4ctzqAis43TDlXS49knJBFcu9y6/fOh6nsL07vgiGcdLHoyDshUFw0RuP43CcBBejcdClfThC4JgJWHpnwcL4EHazKA7aPjT3ok/1hFTU4ul2PPZoWE4ZAEmw0KzjZQAdG6kWa4timH7OBRiMKmGc8tzYA1OGDFYzZpBiBE5ExsFLmShaF2T4UfN/Ae5FYI9PGESEWPReYxi5MNfmZIoNvgUAxJTKLSWp5ITpOpaUJbgUZtK01Qs+F4bLvN5SI6h3S1Fm+ac6lN76gNWrgqXUAIIVNj7WYxeO5DaV85sVyiueV6F0k0ISLNYjbIzicWksnqXHBMvgoCjDRcHzWVQo+cCrzYAl82cCBn4i5Bwu1XyW+5hY4D48B/avwD6tzF+w4taLj3AMbAYW6UgTxYuVb9Xl3lPH0ws9EVjrjY8Q3Oif0iKsPXa+RXV47JbqoPdw8QNzbjx11mKZA6NVhtV9xDLMRUMx3X1ZWLIcQf9gOIzjYTwYhRv6j0lCR3EyxCMSNuh/nRNRUob+XMHYSGEfmdNDLKVgON8VA2D77aqK01oMvRPF4AxODTXJkJEInkUsEEZrSNZoQAsVMviFDeIaaYi7j+4k4s6rxo4OWsgSZaU2sMzAzJaM/I3E/udb17rtn69uHe2cdXqQkz+FsF9DwDiNdBn/zYhpaPeGzbg2CldUmsg84SpjFL1Dy+UE6G4Yjbo+KZWy3MnLLGbq6Wlf7y895rkEMaBt9ZGRRoK4Xft2yF+XEQAjPNJOQrhdGV0yGLYng7oQ7ueCWpXbFS44X6384lKIJV00dHCX4vy+yoGJVJD1LJ2ZpYWP/pKlqlIsJzW/U6xRzFhukyOD8ykCctgEGzPYgMBteCDNaLUVzbkQMINyaXjCYbFMUA78QnBBAUk5lcqIhb+vqXOA9Jw+cas+k15Dn7/XAd97AafM1GRiR5d/3H38sFHl6IUlel+Ww8EgHL7p8rt7z2JOe1TJonC+VQX2NeRaNyENtR6oKoeq0hEE7rcSmNCtD7CqI7pZgdkF54hMJSmrcHO6w+epm0HX0w2tg+/qPN9rLQmHSOhGvzfnJoUObq9hPG7xWiZhb1sj0DXyipCHtXK9mT4DzdRF+gTJJLcMK5JecSYsL+oexduVEoHvCRXtENg1ludS/hr/AhxTCI1sF5Zf8eSQvNoXP9vatf/1gZvKk1uFo0J8SkMXvjV0Z1U4KBM84xU1Xq9oAFEIeVFNoK3MZEGDmZPJFjOrC09hZv+HNTVv1PypqBm/kJvd9g/iYbPh3iFnfDI7B2/s/GXY+e0/RStw1BcZAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=07ba05d5bf6c4d4dbfe3b78f8acb8f2a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Log">5bc1bcc6531003003bf1d9109ec587d4</action_type>
+        <action_type_parent display_value="">5bc1bcc6531003003bf1d9109ec587d4</action_type_parent>
+        <attributes>timeFromCreateToActivate=7000</attributes>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Candidate Registration">b0cdf76fb2c24823a86d217791fd81ff</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:24:52</sys_created_on>
+        <sys_id>274d7f0275c9418489612834441b418a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:02</sys_updated_on>
+        <ui_id>274d7f02-75c9-4184-8961-2834441b418a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VUTYvbMBD9K0Fnx8TJutvNbUm6UNgPaCA9LIuR5bEjkCVXkpNNTf57R7bimN3QNqU9FXLIPM/XG72Z54ZIWgKZE6GKRMAWBAnIloraYVzmCs2Mm0rQ/dqjnzu0ohojLWgybwjbcJFpkGT+/BIQnqFbnLIoZexDPIsmkxn+0jzKbqLJDbD443V2jSkETbHenNz7umdasfvKQWyjOANv3/uwxRFUOnNtTAICrxZkBlg/p8JAQEoqM2qV3veIBpo9SXECNlxazIZ5NiCq7l9JXw3/jpWvJi4iB+TGoPvWm4kfTAfnS2rpyuqa2Vp7165tg1NperLj8ehRSRiNx4NJD0gcgpOvH/Wb9/Ce0dDzK9WSy2LgvEPk5DwdOn/SWumBK3jb+84O+IYZ5LQWdnE5g+i3GUwvYTC7gMGVY9AN/6myXKEuSeTUQ1NxfBol6lI+doojPd/1G+l36PLsBtQGJQCVE5xTkJdTvtqo3ZejRu64bDvyH4ViVPQWtVbztLZuvg0BASUmSkpaVTiIpNJqy9tgbLYMC4FGmAu1w6KGFzKkzFELUd80vEN82cJrqrmj+YBpMPgQELM3C0GNOZFFCSffatdJR91zSNpBtSFM88reYoEt+Hbd+AcLWoIxtIDBGyxw1Tg2AyMNBTd4GSCbj5pmgRtnIUuikNUah2JDWZcp6MPh/W35oxy/ukTT2c8uEcSDS/TQszpL1V8jg8/WKnV4jVZH8LgG/+AaTeP475yjcwv+fmUu2pj/byFefgCNplo7PgcAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=274d7f0275c9418489612834441b418a"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=b0cdf76fb2c24823a86d217791fd81ff"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=b0cdf76fb2c24823a86d217791fd81ff"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=b0cdf76fb2c24823a86d217791fd81ff"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=b0cdf76fb2c24823a86d217791fd81ff"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_b0cdf76fb2c24823a86d217791fd81ff"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b0cdf76fb2c24823a86d217791fd81ff</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:25:02</sys_created_on>
+        <sys_id>643073712f811310ecfd098a6fa4e334</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Walk-In Recruitment Management" source="x_2133455_walk_i_0">2968e3312f411310ecfd098a6fa4e3af</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b0cdf76fb2c24823a86d217791fd81ff</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:25:01</sys_created_on>
+        <sys_id>6c3073712f811310ecfd098a6fa4e31c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Walk-In Recruitment Management" source="x_2133455_walk_i_0">2968e3312f411310ecfd098a6fa4e3af</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:01</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_b0cdf76fb2c24823a86d217791fd81ff"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_b0cdf76fb2c24823a86d217791fd81ff"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>timeFromCreateToActivate=7000</attributes>
+        <authored_on_release_version>-1</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>candidate_registration</internal_name>
+        <label_cache>[{"name":"Created_1.current.number","label":"Trigger - Record Created➛x_2133455_walk_i_0_candidate Record➛Number","type":"string","base_type":"string","usedInstances":{"07ba05d5-bf6c-4d4d-bfe3-b78f8acb8f2a":["ah_subject"],"274d7f02-75c9-4184-8961-2834441b418a":["log_message"]},"attributes":{}},{"name":"Created_1.current","label":"Trigger - Record Created➛x_2133455_walk_i_0_candidate Record","type":"reference","base_type":"reference","usedInstances":{"07ba05d5-bf6c-4d4d-bfe3-b78f8acb8f2a":["record"]},"attributes":{}},{"name":"Created_1.current.email","label":"Trigger - Record Created➛x_2133455_walk_i_0_candidate Record➛Email","type":"string","base_type":"string","usedInstances":{"07ba05d5-bf6c-4d4d-bfe3-b78f8acb8f2a":["ah_to"]},"attributes":{}}]</label_cache>
+        <master>true</master>
+        <name>Candidate Registration</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Candidate Registration">b0cdf76fb2c24823a86d217791fd81ff</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:25:02</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3c3073712f811310ecfd098a6fa4e3f4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:02</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=3c3073712f811310ecfd098a6fa4e3f4"/>
+    <sys_variable_value action="delete_multiple" query="document_key=3c3073712f811310ecfd098a6fa4e3f4"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=3c3073712f811310ecfd098a6fa4e3f4"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=3c3073712f811310ecfd098a6fa4e3f4^sys_idNOT INf83073712f811310ecfd098a6fa4e3f5"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>3c3073712f811310ecfd098a6fa4e3f4</id>
+        <name>Candidate Registration</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:25:02</sys_created_on>
+        <sys_id>f83073712f811310ecfd098a6fa4e3f5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:02</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=f83073712f811310ecfd098a6fa4e3f5"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=3c3073712f811310ecfd098a6fa4e3f4^sys_idNOT IN303073712f811310ecfd098a6fa4e3f7,3830b3712f811310ecfd098a6fa4e312"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,timeFromCreateToActivate=7000,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Candidate Registration">3c3073712f811310ecfd098a6fa4e3f4</model>
+        <model_id>3c3073712f811310ecfd098a6fa4e3f4</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_3c3073712f811310ecfd098a6fa4e3f4</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:25:02</sys_created_on>
+        <sys_id>303073712f811310ecfd098a6fa4e3f7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:02</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=303073712f811310ecfd098a6fa4e3f7"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Candidate Registration">3c3073712f811310ecfd098a6fa4e3f4</model>
+        <model_id>3c3073712f811310ecfd098a6fa4e3f4</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_3c3073712f811310ecfd098a6fa4e3f4</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:25:02</sys_created_on>
+        <sys_id>3830b3712f811310ecfd098a6fa4e312</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:02</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3830b3712f811310ecfd098a6fa4e312"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=3c3073712f811310ecfd098a6fa4e3f4"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3c3073712f811310ecfd098a6fa4e3f4"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=3c3073712f811310ecfd098a6fa4e3f4^sys_idNOT IN3c30b3712f811310ecfd098a6fa4e341"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Candidate Registration">3c3073712f811310ecfd098a6fa4e3f4</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:25:03</sys_created_on>
+        <sys_id>3c30b3712f811310ecfd098a6fa4e341</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:03</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/+1X30/bMBD+V6w8bVInwRgvvG1jSJXYkIBtDwhFbnxpLVy7sy9tM8T/vnN+tCZNIYxmmyaeWp+du+/uvs+5XN1GaOV4DHaoHXKdwEXuhiI6iqJBpPgIFP295CMFtJYawWquLvMZkBm9OdZ86vcEzEAL0Fg+mkyMTOBUOlpfXQ+iKdeCo7F5dIQ2g0GUWjO9hOlMcSRfKVeOjMYKsNHR/t7eICr8VkHI4ZyrzK+X8dv9g4N3h4fxgqubWMZ7cUK+pfB+CIZ05DL/1u10MpFKWNAlxhm3FBM9gtuN3BtwsKUEFXrCDkv0xRCrxIL0K4sFLs60yoMjSyd/QvF85iAOClqdSC8mZnEOKRDiBE6kLsJVm8okXK1WHKmrowzBUS53d6u6nEhQVXNdYuUM3yco53UD7gZd2HCeaXam2acqR1ZUyG3So6TAI9S4pazgR+YTKjJP6855ltDh9DSIajRLMkvZI6N6srrKDGsE6XDKx1CGIb8KEgyakH514eqzdE7qcZD7FijF/iYWlYeAamI8B8J1G1G6CsVmOjY6XlFvLZkaf0MbtbmDCLa2fGtsbHDgX9VGxMXc81zUlOtBLN8noNkFUKuN/0X0Ld+xXEYGJ02KpsayD2RnQx+JF+AL4Xwx+k1oq7D1pyBN5JDrgCFQ32dWo90CrDdcXTCRa8t2D+rZWl8Qq2K3YtP8PhEaWq+sHaW+hbDbg7+oPVCdMgviy64FznW+oW8fSWqSdM4SQ8GW2JtSRjy5GVuTabENxfoEeyUg5ZnC1/29ko2Fh+HcP/E3heoR0e0XajQsZlOp4V5Hva4p1xr2RZ1lqT4amvyxvLqb2qy33JM+ZZ7IhiQAUHNhkwHd+h4m0+IeW/Lqre/VF93vtn3BNboYTcyFiAPEq4+AqRGgjoOuVL0mes8ydNFd0DOaQ1efaT2NcsVE0NMc13bN0xDir3gquu3tQjUaYpO2DkEyZVVxaPIf5QwnQJgUXS/kuUDV5+DoG9qEdmwYbTD7R8DtZlDzSFqmtbLdjQugND5lVmsw8pHgL++DtvIVytxQ81hJAbEq93b/Yih4EEBr7VwV/blvjNZ0HwqILSX4D7ly/Qv2r5SBBBUAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=3c3073712f811310ecfd098a6fa4e3f4^sys_idNOT IN7830b3712f811310ecfd098a6fa4e33f,bc30b3712f811310ecfd098a6fa4e331"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Log">5bc1bcc6531003003bf1d9109ec587d4</action_type>
+        <action_type_parent display_value="Log">0e0ae8c2531003003bf1d9109ec587c8</action_type_parent>
+        <attributes>timeFromCreateToActivate=7000</attributes>
+        <comment/>
+        <compiled_snapshot>5bc1bcc6531003003bf1d9109ec587d4</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Candidate Registration">3c3073712f811310ecfd098a6fa4e3f4</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:25:03</sys_created_on>
+        <sys_id>7830b3712f811310ecfd098a6fa4e33f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:03</sys_updated_on>
+        <ui_id>274d7f02-75c9-4184-8961-2834441b418a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VUTYvbMBD9K0Fnx8TJutvNbUm6UNgPaCA9LIuR5bEjkCVXkpNNTf57R7bimN3QNqU9FXLIPM/XG72Z54ZIWgKZE6GKRMAWBAnIloraYVzmCs2Mm0rQ/dqjnzu0ohojLWgybwjbcJFpkGT+/BIQnqFbnLIoZexDPIsmkxn+0jzKbqLJDbD443V2jSkETbHenNz7umdasfvKQWyjOANv3/uwxRFUOnNtTAICrxZkBlg/p8JAQEoqM2qV3veIBpo9SXECNlxazIZ5NiCq7l9JXw3/jpWvJi4iB+TGoPvWm4kfTAfnS2rpyuqa2Vp7165tg1NperLj8ehRSRiNx4NJD0gcgpOvH/Wb9/Ce0dDzK9WSy2LgvEPk5DwdOn/SWumBK3jb+84O+IYZ5LQWdnE5g+i3GUwvYTC7gMGVY9AN/6myXKEuSeTUQ1NxfBol6lI+doojPd/1G+l36PLsBtQGJQCVE5xTkJdTvtqo3ZejRu64bDvyH4ViVPQWtVbztLZuvg0BASUmSkpaVTiIpNJqy9tgbLYMC4FGmAu1w6KGFzKkzFELUd80vEN82cJrqrmj+YBpMPgQELM3C0GNOZFFCSffatdJR91zSNpBtSFM88reYoEt+Hbd+AcLWoIxtIDBGyxw1Tg2AyMNBTd4GSCbj5pmgRtnIUuikNUah2JDWZcp6MPh/W35oxy/ukTT2c8uEcSDS/TQszpL1V8jg8/WKnV4jVZH8LgG/+AaTeP475yjcwv+fmUu2pj/byFefgCNplo7PgcAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7830b3712f811310ecfd098a6fa4e33f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes>timeFromCreateToActivate=7000</attributes>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Candidate Registration">3c3073712f811310ecfd098a6fa4e3f4</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:25:03</sys_created_on>
+        <sys_id>bc30b3712f811310ecfd098a6fa4e331</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:03</sys_updated_on>
+        <ui_id>07ba05d5-bf6c-4d4d-bfe3-b78f8acb8f2a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227bOBD9FULPrla2fInz1rURbIBegCToYlEUAkVSFjeUqCWpOF4j/75DibblCxQ7bRYumjdzeDszPGdm5K9LL8cZ8y49g2PBomrQ8R6wKK3xMep1w7A/GERzLO4jHgURwTnlFBu7jHJdCLz4ctzqAis43TDlXS49knJBFcu9y6/fOh6nsL07vgiGcdLHoyDshUFw0RuP43CcBBejcdClfThC4JgJWHpnwcL4EHazKA7aPjT3ok/1hFTU4ul2PPZoWE4ZAEmw0KzjZQAdG6kWa4timH7OBRiMKmGc8tzYA1OGDFYzZpBiBE5ExsFLmShaF2T4UfN/Ae5FYI9PGESEWPReYxi5MNfmZIoNvgUAxJTKLSWp5ITpOpaUJbgUZtK01Qs+F4bLvN5SI6h3S1Fm+ac6lN76gNWrgqXUAIIVNj7WYxeO5DaV85sVyiueV6F0k0ISLNYjbIzicWksnqXHBMvgoCjDRcHzWVQo+cCrzYAl82cCBn4i5Bwu1XyW+5hY4D48B/avwD6tzF+w4taLj3AMbAYW6UgTxYuVb9Xl3lPH0ws9EVjrjY8Q3Oif0iKsPXa+RXV47JbqoPdw8QNzbjx11mKZA6NVhtV9xDLMRUMx3X1ZWLIcQf9gOIzjYTwYhRv6j0lCR3EyxCMSNuh/nRNRUob+XMHYSGEfmdNDLKVgON8VA2D77aqK01oMvRPF4AxODTXJkJEInkUsEEZrSNZoQAsVMviFDeIaaYi7j+4k4s6rxo4OWsgSZaU2sMzAzJaM/I3E/udb17rtn69uHe2cdXqQkz+FsF9DwDiNdBn/zYhpaPeGzbg2CldUmsg84SpjFL1Dy+UE6G4Yjbo+KZWy3MnLLGbq6Wlf7y895rkEMaBt9ZGRRoK4Xft2yF+XEQAjPNJOQrhdGV0yGLYng7oQ7ueCWpXbFS44X6384lKIJV00dHCX4vy+yoGJVJD1LJ2ZpYWP/pKlqlIsJzW/U6xRzFhukyOD8ykCctgEGzPYgMBteCDNaLUVzbkQMINyaXjCYbFMUA78QnBBAUk5lcqIhb+vqXOA9Jw+cas+k15Dn7/XAd97AafM1GRiR5d/3H38sFHl6IUlel+Ww8EgHL7p8rt7z2JOe1TJonC+VQX2NeRaNyENtR6oKoeq0hEE7rcSmNCtD7CqI7pZgdkF54hMJSmrcHO6w+epm0HX0w2tg+/qPN9rLQmHSOhGvzfnJoUObq9hPG7xWiZhb1sj0DXyipCHtXK9mT4DzdRF+gTJJLcMK5JecSYsL+oexduVEoHvCRXtENg1ludS/hr/AhxTCI1sF5Zf8eSQvNoXP9vatf/1gZvKk1uFo0J8SkMXvjV0Z1U4KBM84xU1Xq9oAFEIeVFNoK3MZEGDmZPJFjOrC09hZv+HNTVv1PypqBm/kJvd9g/iYbPh3iFnfDI7B2/s/GXY+e0/RStw1BcZAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=bc30b3712f811310ecfd098a6fa4e331"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=3c3073712f811310ecfd098a6fa4e3f4"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=3c3073712f811310ecfd098a6fa4e3f4"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=3c3073712f811310ecfd098a6fa4e3f4"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=3c3073712f811310ecfd098a6fa4e3f4"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_3c3073712f811310ecfd098a6fa4e3f4"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_3c3073712f811310ecfd098a6fa4e3f4</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:25:02</sys_created_on>
+        <sys_id>7030b3712f811310ecfd098a6fa4e30e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Walk-In Recruitment Management" source="x_2133455_walk_i_0">2968e3312f411310ecfd098a6fa4e3af</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_3c3073712f811310ecfd098a6fa4e3f4</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:25:02</sys_created_on>
+        <sys_id>b030b3712f811310ecfd098a6fa4e319</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Walk-In Recruitment Management" source="x_2133455_walk_i_0">2968e3312f411310ecfd098a6fa4e3af</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_3c3073712f811310ecfd098a6fa4e3f4"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_3c3073712f811310ecfd098a6fa4e3f4"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>b0cdf76fb2c24823a86d217791fd81ff</sys_id>
+        <latest_snapshot>3c3073712f811310ecfd098a6fa4e3f4</latest_snapshot>
+        <compiler_build/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=b0cdf76fb2c24823a86d217791fd81ff^sys_idNOT IN7c30b3712f811310ecfd098a6fa4e37c"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan/>
+        <plan_id>b0cdf76fb2c24823a86d217791fd81ff</plan_id>
+        <snapshot>3c3073712f811310ecfd098a6fa4e3f4</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 06:25:03</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7c30b3712f811310ecfd098a6fa4e37c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 06:25:03</sys_updated_on>
+        <trigger display_value="">7830b3712f811310ecfd098a6fa4e37b</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=b0cdf76fb2c24823a86d217791fd81ff"/>
+</record_update>
