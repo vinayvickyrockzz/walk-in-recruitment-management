@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_visibility">
+    <par_dashboard_visibility action="INSERT_OR_UPDATE">
+        <dashboard display_value="Recruitment Dashboard">f4dd1e9ff2184c6dacb2ac23d9524d04</dashboard>
+        <experience display_value="">8053643f36b6425b95dab0a8dda343e4</experience>
+        <sys_class_name>par_dashboard_visibility</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 09:07:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7ee6d284b3714c0fa3dd8e753f06649a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Walk-In Recruitment Management" source="x_2133455_walk_i_0">2968e3312f411310ecfd098a6fa4e3af</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_update_name>par_dashboard_visibility_7ee6d284b3714c0fa3dd8e753f06649a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 09:07:28</sys_updated_on>
+    </par_dashboard_visibility>
+</record_update>
