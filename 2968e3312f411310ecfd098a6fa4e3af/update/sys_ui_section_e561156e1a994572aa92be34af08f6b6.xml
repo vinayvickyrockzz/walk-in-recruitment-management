@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Candidate Details" section_id="e561156e1a994572aa92be34af08f6b6" sys_domain="global" table="x_2133455_walk_i_0_candidate" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>63fec7825fa14cfca6ae0ef84c943854</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>1c39bf0c1f194a248352ee305542bbf8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>first_name</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>d9e858d202c54579b11e7b40dab54bac</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>email</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>b43bb4f59f654d2c9992dadc118a9bee</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>experience</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>502f7390d71040209d0518d1babdaba5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>current_employer</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>eb8ab26983d64b5c8b32ef70f9d4c7d5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>d5fefb7479fd4d019587b56f8b4b6d93</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>candidate_status</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>3a0b37176a964f17be897a554e0caf7a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>last_name</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>76b476f5ab1a49378882960f7b156168</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>mobile_number</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>48337dad4e6b43e38652e7ba21841c35</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>qualification</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>89ac0db21eb94f95852c3822b0df9e66</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>current_ctc</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>f090fa679a0542e9ad5e174c09f2c43a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>193bee0b0f664acdaa2962f714627ab6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>5f1d3979abbb44458c591136c68773c1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>expected_ctc</element>
+            <position>14</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>1449750f2e5c4ea8833a2c8c4e871a5a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>notice_period</element>
+            <position>15</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>9fb94d486ff9457499207d32969f5e6d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>position_applied</element>
+            <position>16</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>f6af65aa3437453bb38424012a8da8e2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>17</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>7e32b71451714cdd9dca349eb94efa7a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>source</element>
+            <position>18</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>8e1f3ab251f84813bd73a454a69ce176</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>registration_date</element>
+            <position>19</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>19255473d9154c049277c66bde4dcf2c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assigned_recruiter</element>
+            <position>20</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>24753c7b6cf641f6ae1d5904a514be5d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>21</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>76b0b03a39d94e658597da2a442ce379</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>address</element>
+            <position>22</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>19f98226a5e2438197cd181ee3bda496</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>skills</element>
+            <position>23</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 09:07:33</sys_created_on>
+            <sys_id>a57468f79b2f48789b4197397a1d247f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Candidate Details" display_value="Candidate Details" name="x_2133455_walk_i_0_candidate" sys_domain="global" view="Default view">e561156e1a994572aa92be34af08f6b6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 09:07:33</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Candidate Details</caption>
+            <header>false</header>
+            <name>x_2133455_walk_i_0_candidate</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 05:54:24</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e561156e1a994572aa92be34af08f6b6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2133455_walk_i_0_candidate</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Walk-In Recruitment Management" source="x_2133455_walk_i_0">2968e3312f411310ecfd098a6fa4e3af</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+            <sys_update_name>sys_ui_section_e561156e1a994572aa92be34af08f6b6</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 05:54:24</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

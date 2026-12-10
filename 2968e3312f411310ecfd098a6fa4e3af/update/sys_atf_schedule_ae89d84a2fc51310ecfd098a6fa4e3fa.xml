@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_schedule">
+    <sys_atf_schedule action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <description>This schedule will perform the following actions:
+
+Run suite 'Walk-In Recruitment Core Tests' on a system with this configuration:
+Any browser on any version
+Any operating system on any version</description>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time/>
+        <max_drift/>
+        <name>CICD adhoc schedule</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <performance_test>false</performance_test>
+        <repeat_every/>
+        <run_as display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek/>
+        <run_daysofweek/>
+        <run_end/>
+        <run_in_cloud>false</run_in_cloud>
+        <run_month/>
+        <run_period/>
+        <run_start>2026-12-10 09:25:40</run_start>
+        <run_time/>
+        <run_type>on_demand</run_type>
+        <run_weekinmonth/>
+        <script><![CDATA[new global.ScheduledTestProcessor().executeScheduledSuites('ae89d84a2fc51310ecfd098a6fa4e3fa');]]></script>
+        <sys_class_name>sys_atf_schedule</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 09:25:40</sys_created_on>
+        <sys_id>ae89d84a2fc51310ecfd098a6fa4e3fa</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>CICD adhoc schedule</sys_name>
+        <sys_package display_value="Walk-In Recruitment Management" source="x_2133455_walk_i_0">2968e3312f411310ecfd098a6fa4e3af</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_update_name>sys_atf_schedule_ae89d84a2fc51310ecfd098a6fa4e3fa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 09:25:40</sys_updated_on>
+        <time_zone/>
+        <upgrade_safe>false</upgrade_safe>
+    </sys_atf_schedule>
+</record_update>

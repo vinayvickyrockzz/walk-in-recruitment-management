@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>false</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_2133455_walk_i_0_int_round</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition table="x_2133455_walk_i_0_int_round">round_statusVALCHANGES<item endquery="false" field="round_status" goto="false" newquery="false" operator="VALCHANGES" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Candidate Status Sync</name>
+        <order>200</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function candidateStatusSync(current, previous) {
+    var roundStatus = current.getValue('round_status');
+    var previousStatus = previous.getValue('round_status');
+
+    if (roundStatus === previousStatus) {
+        return;
+    }
+
+    var candidateSysId = current.getValue('candidate');
+    var newCandidateStatus = '';
+
+    if (roundStatus === 'cleared') {
+        var roundType = current.getValue('round_type');
+        if (roundType === 'final_discussion') {
+            newCandidateStatus = 'selected';
+        } else {
+            newCandidateStatus = 'interview_scheduled';
+        }
+    } else if (roundStatus === 'rejected') {
+        newCandidateStatus = 'rejected';
+    } else if (roundStatus === 'hold') {
+        newCandidateStatus = 'hold';
+    } else if (roundStatus === 'in_progress') {
+        newCandidateStatus = 'interview_in_progress';
+    }
+
+    if (newCandidateStatus && candidateSysId) {
+        var candidate = new GlideRecord('x_2133455_walk_i_0_candidate');
+        if (candidate.get(candidateSysId)) {
+            candidate.setValue('candidate_status', newCandidateStatus);
+            candidate.update();
+        }
+    }
+})(current, previous);
+]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 05:59:03</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d2dd0c350b434898b3b48a37dd7c8b14</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Candidate Status Sync</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Walk-In Recruitment Management" source="x_2133455_walk_i_0">2968e3312f411310ecfd098a6fa4e3af</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_update_name>sys_script_d2dd0c350b434898b3b48a37dd7c8b14</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 05:59:03</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=d2dd0c350b434898b3b48a37dd7c8b14"/>
+</record_update>

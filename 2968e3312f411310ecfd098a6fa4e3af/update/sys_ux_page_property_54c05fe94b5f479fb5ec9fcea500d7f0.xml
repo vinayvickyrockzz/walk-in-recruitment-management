@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="INSERT_OR_UPDATE">
+        <choices/>
+        <description/>
+        <name>view</name>
+        <order>1000</order>
+        <page display_value="Recruitment Management">8053643f36b6425b95dab0a8dda343e4</page>
+        <required_translations/>
+        <route/>
+        <suffix>view</suffix>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 09:07:35</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>54c05fe94b5f479fb5ec9fcea500d7f0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>view</sys_name>
+        <sys_package display_value="Walk-In Recruitment Management" source="x_2133455_walk_i_0">2968e3312f411310ecfd098a6fa4e3af</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_update_name>sys_ux_page_property_54c05fe94b5f479fb5ec9fcea500d7f0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 09:07:35</sys_updated_on>
+        <type>string</type>
+        <unique_name/>
+        <value>workspace-b12f4b87ac854b00bd8bb23d125b903a</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="delete_multiple" query="documentkey=54c05fe94b5f479fb5ec9fcea500d7f0"/>
+</record_update>

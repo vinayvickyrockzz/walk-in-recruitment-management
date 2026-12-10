@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="e408b5b26d6d442194a53b7e1972c44f" label="Candidate" name="x_2133455_walk_i_0_candidate" type="collection">
+        <element label="Current Employer" max_length="255" name="current_employer" type="string"/>
+        <element label="Mobile Number" mandatory="true" max_length="15" name="mobile_number" type="string"/>
+        <element label="Source" name="source" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Walk-In" sequence="1" value="walk_in"/>
+                <element inactive_on_update="false" label="Job Portal" sequence="3" value="job_portal"/>
+                <element inactive_on_update="false" label="Referral" sequence="2" value="referral"/>
+                <element inactive_on_update="false" label="Campus" sequence="4" value="campus"/>
+                <element inactive_on_update="false" label="Other" sequence="6" value="other"/>
+                <element inactive_on_update="false" label="Agency" sequence="5" value="agency"/>
+            </choice>
+        </element>
+        <element label="Assigned Recruiter" name="assigned_recruiter" reference="sys_user" type="reference"/>
+        <element label="Qualification" max_length="255" name="qualification" type="string"/>
+        <element label="Expected CTC" name="expected_ctc" type="decimal"/>
+        <element display="true" label="First Name" mandatory="true" max_length="100" name="first_name" type="string"/>
+        <element label="Waitlist Reason" max_length="500" name="waitlist_reason" type="string"/>
+        <element label="Notice Period (Days)" name="notice_period" type="integer"/>
+        <element default="javascript:global.getNextObjNumberPadded();" label="Candidate ID" name="number" type="string"/>
+        <element label="Last Name" mandatory="true" max_length="100" name="last_name" type="string"/>
+        <element label="Skills" max_length="1000" name="skills" type="string"/>
+        <element label="Position Applied" name="position_applied" reference="x_2133455_walk_i_0_job_req" type="reference"/>
+        <element label="Follow-up Date" name="followup_date" type="glide_date"/>
+        <element label="Experience (Years)" name="experience" type="integer"/>
+        <element default="javascript:gs.nowDateTime()" label="Registration Date" name="registration_date" type="glide_date"/>
+        <element label="Current CTC" name="current_ctc" type="decimal"/>
+        <element default="registered" label="Candidate Status" name="candidate_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Registered" sequence="1" value="registered"/>
+                <element inactive_on_update="false" label="Hold" sequence="7" value="hold"/>
+                <element inactive_on_update="false" label="Interview Scheduled" sequence="5" value="interview_scheduled"/>
+                <element inactive_on_update="false" label="Shortlisted" sequence="4" value="shortlisted"/>
+                <element inactive_on_update="false" label="Checked In" sequence="2" value="checked_in"/>
+                <element inactive_on_update="false" label="Selected" sequence="10" value="selected"/>
+                <element inactive_on_update="false" label="Joined" sequence="11" value="joined"/>
+                <element inactive_on_update="false" label="Interview In Progress" sequence="6" value="interview_in_progress"/>
+                <element inactive_on_update="false" label="Rejected" sequence="9" value="rejected"/>
+                <element inactive_on_update="false" label="Waitlisted" sequence="8" value="waitlisted"/>
+                <element inactive_on_update="false" label="HR Screening" sequence="3" value="hr_screening"/>
+            </choice>
+        </element>
+        <element label="Email" mandatory="true" name="email" type="email"/>
+        <element label="Address" max_length="500" name="address" type="string"/>
+        <index name="index">
+            <element name="assigned_recruiter"/>
+        </index>
+        <index name="index2">
+            <element name="position_applied"/>
+        </index>
+    </element>
+</database>

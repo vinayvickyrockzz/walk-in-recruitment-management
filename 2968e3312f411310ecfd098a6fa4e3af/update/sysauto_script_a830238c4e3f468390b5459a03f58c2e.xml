@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysauto_script">
+    <sysauto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time/>
+        <max_drift/>
+        <name>Interview Reminder 1-Hour</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as/>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek>1</run_dayofweek>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month/>
+        <run_period>1970-01-01 00:15:00</run_period>
+        <run_start/>
+        <run_time>1970-01-01 00:00:00</run_time>
+        <run_type>periodically</run_type>
+        <run_weekinmonth/>
+        <script><![CDATA[(function () {
+    try {
+        var now = new GlideDateTime();
+        var start45 = new GlideDateTime();
+        start45.addSeconds(45 * 60);
+        var start75 = new GlideDateTime();
+        start75.addSeconds(75 * 60);
+
+        var gr = new GlideRecord('x_2133455_walk_i_0_int_round');
+        gr.addQuery('round_status', 'scheduled');
+        gr.addQuery('scheduled_start', '>=', start45.getValue());
+        gr.addQuery('scheduled_start', '<=', start75.getValue());
+        gr.query();
+
+        var count = 0;
+        while (gr.next()) {
+            var candidateGr = gr.candidate.getRefRecord();
+            var candidateEmail = candidateGr.getValue('email') || '';
+            var candidateName = candidateGr.getValue('first_name') + ' ' + candidateGr.getValue('last_name');
+            var panelEmail = gr.panel_member.getRefRecord().getValue('email') || '';
+            var panelName = gr.panel_member.getDisplayValue();
+            var roundType = gr.round_type.getDisplayValue();
+            var startTime = gr.scheduled_start.getDisplayValue();
+            var endTime = gr.scheduled_end.getDisplayValue();
+
+            var subject = 'Interview Reminder - 1 Hour';
+            var body = 'This is a reminder that an interview is scheduled in approximately 1 hour.\n\n' +
+                'Candidate: ' + candidateName + '\n' +
+                'Panel Member: ' + panelName + '\n' +
+                'Round Type: ' + roundType + '\n' +
+                'Scheduled Start: ' + startTime + '\n' +
+                'Scheduled End: ' + endTime + '\n\n' +
+                'Please ensure you are prepared and available for the interview.';
+
+            if (candidateEmail) {
+                var emailCandidate = new GlideEmailOutbound();
+                emailCandidate.setSubject(subject);
+                emailCandidate.setBody(body);
+                emailCandidate.addRecipient(candidateEmail);
+                emailCandidate.save();
+            }
+
+            if (panelEmail) {
+                var emailPanel = new GlideEmailOutbound();
+                emailPanel.setSubject(subject);
+                emailPanel.setBody(body);
+                emailPanel.addRecipient(panelEmail);
+                emailPanel.save();
+            }
+
+            count++;
+        }
+
+        gs.info('Interview Reminder 1-Hour: Processed ' + count + ' upcoming interviews');
+    } catch (e) {
+        gs.error('Interview Reminder 1-Hour failed: ' + e.message);
+    }
+})();
+]]></script>
+        <sys_class_name>sysauto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 09:04:37</sys_created_on>
+        <sys_id>a830238c4e3f468390b5459a03f58c2e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Interview Reminder 1-Hour</sys_name>
+        <sys_package display_value="Walk-In Recruitment Management" source="x_2133455_walk_i_0">2968e3312f411310ecfd098a6fa4e3af</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Walk-In Recruitment Management">2968e3312f411310ecfd098a6fa4e3af</sys_scope>
+        <sys_update_name>sysauto_script_a830238c4e3f468390b5459a03f58c2e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 09:04:37</sys_updated_on>
+        <time_zone/>
+        <upgrade_safe>false</upgrade_safe>
+    </sysauto_script>
+</record_update>

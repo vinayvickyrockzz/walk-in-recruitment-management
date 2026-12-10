@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="ad5ef613b23e4bdc90242f26f8b653e7" label="Hold Queue" name="x_2133455_walk_i_0_hold_q" type="collection">
+        <element label="Hold Reason" max_length="1000" name="hold_reason" type="string"/>
+        <element label="Notes" max_length="2000" name="notes" type="string"/>
+        <element label="Review Date" name="review_date" type="glide_date"/>
+        <element display="true" label="Candidate" mandatory="true" name="candidate" reference="x_2133455_walk_i_0_candidate" type="reference"/>
+        <element default="active" label="Hold Status" name="hold_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Rejected" sequence="4" value="rejected"/>
+                <element inactive_on_update="false" label="Released" sequence="3" value="released"/>
+                <element inactive_on_update="false" label="Active" sequence="1" value="active"/>
+                <element inactive_on_update="false" label="Reviewed" sequence="2" value="reviewed"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="candidate"/>
+        </index>
+    </element>
+</database>
